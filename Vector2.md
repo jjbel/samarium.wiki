@@ -71,5 +71,3 @@ fmt::print("Vector = {}", vec); // Vector = [2, 3]
 14. `[[nodiscard]] constexpr inline Vector2_t<T> operator/(Vector2_t<T> lhs, const Vector2_t<T>& rhs) noexcept;`
 
 15. `[[nodiscard]] constexpr inline Vector2_t<T> operator/(Vector2_t<T> lhs, T rhs) noexcept;`
-
-
