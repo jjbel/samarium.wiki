@@ -48,11 +48,13 @@ fmt::print("Vector = {}", vec); // Vector = [2, 3]
 
 `Vector2_t` is overloaded on common mathematical operators. Operations are conducted element wise. **This means that multiplication is element wise,** and not the dot or cross product.
 
-1. `constexpr Vector2_t<T> operator+=(const Vector2_t& rhs) noexcept`
+Given 2 `Vector2_t`s, `lhs` and `rhs`
 
-2. `constexpr Vector2_t<T> operator-=(const Vector2_t& rhs) noexcept`
+1. `constexpr Vector2_t<T> operator+=(rhs) noexcept`
 
-3. `constexpr Vector2_t<T> operator*=(const Vector2_t& rhs) noexcept`
+2. `constexpr Vector2_t<T> operator-=(rhs) noexcept`
+
+3. `constexpr Vector2_t<T> operator*=(rhs) noexcept`
 
 4. `constexpr Vector2_t<T> operator*=(T rhs) noexcept`
 
@@ -60,20 +62,20 @@ fmt::print("Vector = {}", vec); // Vector = [2, 3]
 
 6. `constexpr Vector2_t<T> operator/=(T rhs) noexcept`
 
-7. `[[nodiscard]] constexpr inline bool operator==(const Vector2_t<T>& lhs, const Vector2_t<T>& rhs) noexcept;`
+7. `[[nodiscard]] constexpr inline bool operator==(lhs, rhs) noexcept;`
 
-8. `[[nodiscard]] constexpr inline bool operator!=(const Vector2_t<T>& lhs, const Vector2_t<T>& rhs);`
+8. `[[nodiscard]] constexpr inline bool operator!=(lhs, rhs);`
 
-9. `[[nodiscard]] constexpr inline Vector2_t<T> operator+(Vector2_t<T> lhs, const Vector2_t<T>& rhs) noexcept;`
+9. `[[nodiscard]] constexpr inline Vector2_t<T> operator+(lhs, rhs) noexcept;`
 
-10. `[[nodiscard]] constexpr inline Vector2_t<T> operator-(Vector2_t<T> lhs, const Vector2_t<T>& rhs) noexcept;`
+10. `[[nodiscard]] constexpr inline Vector2_t<T> operator-(lhs, rhs) noexcept;`
 
-11. `[[nodiscard]] constexpr inline Vector2_t<T> operator*(Vector2_t<T> lhs, const Vector2_t<T>& rhs) noexcept;`
+11. `[[nodiscard]] constexpr inline Vector2_t<T> operator*(lhs, rhs) noexcept;`
 
-12. `[[nodiscard]] constexpr inline Vector2_t<T> operator*(Vector2_t<T> lhs, T rhs) noexcept;`
+12. `[[nodiscard]] constexpr inline Vector2_t<T> operator*(lhs, T rhs) noexcept;`
 
 13. `[[nodiscard]] constexpr inline Vector2_t<T> operator*(T lhs, Vector2_t<T> rhs) noexcept;`
 
-14. `[[nodiscard]] constexpr inline Vector2_t<T> operator/(Vector2_t<T> lhs, const Vector2_t<T>& rhs) noexcept;`
+14. `[[nodiscard]] constexpr inline Vector2_t<T> operator/(lhs, rhs) noexcept;`
 
-15. `[[nodiscard]] constexpr inline Vector2_t<T> operator/(Vector2_t<T> lhs, T rhs) noexcept;`
+15. `[[nodiscard]] constexpr inline Vector2_t<T> operator/(lhs, T rhs) noexcept;`
