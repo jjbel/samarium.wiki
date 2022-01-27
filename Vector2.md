@@ -30,6 +30,12 @@ fmt::print("Vector = {}", vec); // Vector = [2, 3]
 
 1. `constexpr Vector2_t(T x_, T y_) noexcept` : Construct from an x and a y coordinate
 
+## Literals
+
+`consteval auto operator"" _x(long double x);` : constructs `Vector2{x, 0}`
+
+`consteval auto operator"" _y(long double y);` : constructs `Vector2{0, y}`
+
 ## Member Functions
 
 1. `constexpr double length() const noexcept;` : length of the vector
