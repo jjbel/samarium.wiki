@@ -32,9 +32,9 @@ fmt::print("Vector = {}", vec); // Vector = [2, 3]
 
 ## Literals
 
-`consteval auto operator"" _x(long double x);` : constructs `Vector2{x, 0}`
+1. `consteval auto operator"" _x(long double x);` : constructs `Vector2{x, 0}`
 
-`consteval auto operator"" _y(long double y);` : constructs `Vector2{0, y}`
+2. `consteval auto operator"" _y(long double y);` : constructs `Vector2{0, y}`
 
 ## Member Functions
 
